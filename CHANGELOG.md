@@ -1,0 +1,18 @@
+# Changelog
+
+## 0.1.0 (2026-12-14)
+- First full build from the approved plan (PLAN.md).
+- Hero: cropped and compressed portrait video (MP4 1.6 MB, WebM 3.0 MB) in an arch frame on desktop, full-bleed on mobile, arch-opening reveal, poster fallback for reduced motion and save-data.
+- Sections: about, collection (4 categories with prefilled WhatsApp messages), parallax band, gallery with lightbox, visit (map, address, hours), WhatsApp chat section, footer with WhatsApp logo.
+- WhatsApp-first contact: header button, hero, collection links, chat chips, floating button (desktop), sticky bottom bar (mobile), footer logo.
+- EN/ES switcher (browser language detected, choice remembered).
+- New CLEO logo (SVG, outlined text), favicon, Open Graph image.
+- SEO: title, description, Open Graph, JSON-LD ClothingStore built from config, alt text on all images.
+- Tested at 375, 768 and 1440 px; local Lighthouse: mobile 97/100/100/100, desktop 100/100/100/100 (performance/accessibility/best practices/SEO).
+
+### Still needed
+- WhatsApp number, phone, address, opening hours, Instagram in `js/config.js`
+- Real reviews (reviews section not built yet)
+- Confirm which of the supplied interior photos are Cleo (3 left out); confirm rights for the watermarked storefront photo
+- Final domain, then update canonical and og:image URLs in `index.html`
+- Not verified: Google Maps embed (blocked in the build sandbox), hero video playback on real iPhone/Safari
