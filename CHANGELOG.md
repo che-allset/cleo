@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.3 (2026-12-14)
+- CSS/JS links carry a version (`?v=`) so browsers that cached the old files load the new ones. Bump the number on each release.
+
 ## 0.3.2 (2026-12-14)
 - Language switch is now a visible EN / ES toggle; page title and description follow the language.
 - Spanish copy proofread and corrected (naturalness, agreement, image descriptions).
