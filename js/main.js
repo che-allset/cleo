@@ -38,41 +38,41 @@
       "wa.default": "Hello Cleo! I found you on your website.",
       "foot.tag": "Fashion boutique in Estepona, Málaga.",
       "ph.addr": "[ADD ADDRESS]", "ph.hours": "[ADD OPENING HOURS]",
-      "lang.btn": "ES", "lb.close": "Close", "lb.prev": "Previous", "lb.next": "Next"
+      "meta.title": "Cleo Estepona | Fashion boutique in Estepona", "meta.desc": "Cleo is a women's fashion boutique in Estepona. Dresses, lace, knitwear, jewellery and bags.", "lb.close": "Close", "lb.prev": "Previous", "lb.next": "Next"
     },
     es: {
       skip: "Saltar al contenido",
       "nav.collection": "Colección", "nav.gallery": "Galería", "nav.visit": "Visítanos", "nav.about": "Sobre Cleo",
       "btn.chat": "Escríbenos por WhatsApp", "btn.chatShort": "WhatsApp", "btn.directions": "Cómo llegar", "btn.collection": "Ver la colección",
       "hero.eyebrow": "Boutique de moda · Estepona",
-      "hero.title": "Estilo, <em>bañado de sol.</em>",
-      "hero.sub": "Prendas fáciles y con color para la Costa del Sol.",
+      "hero.title": "Estilo, <em>bañado por el sol.</em>",
+      "hero.sub": "Prendas cómodas y llenas de color para la Costa del Sol.",
       "about.eyebrow": "Sobre Cleo",
       "about.title": "Moda con un poco de <em>sol.</em>",
       "about.p1": "Cleo es una boutique de moda femenina en Estepona. Vestidos fluidos, encajes delicados, punto suave, joyas y bolsos con carácter, presentados en el escaparate y listos para probar.",
       "about.p2": "¿No sabes qué te favorece? Pásate por la tienda y te ayudamos a elegir.",
       "col.eyebrow": "La colección", "col.title": "Lo que encontrarás",
       "col.sub": "Las prendas cambian con la temporada. Pásate a ver qué hay ahora en tienda.",
-      "col.1.t": "Vestidos y encaje", "col.1.p": "Ligeros, fluidos y pensados para las noches de verano.",
-      "col.2.t": "Punto y camisas", "col.2.p": "Capas suaves para los días más frescos.",
-      "col.3.t": "Chaquetas y botas", "col.3.p": "El toque final que te lleva hasta el invierno.",
+      "col.1.t": "Vestidos y encaje", "col.1.p": "Ligeros, fluidos y pensados para las noches cálidas.",
+      "col.2.t": "Punto y camisas", "col.2.p": "Prendas suaves para superponer en los días más frescos.",
+      "col.3.t": "Chaquetas y botas", "col.3.p": "El toque final que te acompaña hasta el invierno.",
       "col.4.t": "Joyas y bolsos", "col.4.p": "Collares con personalidad, bolsos y pequeños detalles.",
       "band.text": "Prendas que <em>atrapan la luz.</em>",
-      "gal.eyebrow": "Galería", "gal.title": "Escaparate", "gal.sub": "Un vistazo a los escaparates y las perchas de Cleo.",
+      "gal.eyebrow": "Galería", "gal.title": "Escaparate", "gal.sub": "Un vistazo a los escaparates y los percheros de Cleo.",
       "gal.a1": "La fachada de Cleo en Estepona, con su ventana en arco y el cartel de madera",
       "gal.a2": "Vestido cruzado de rayas frente a un espejo dorado en forma de sol",
-      "gal.a3": "Escaparate con conjuntos de encaje blanco, un vestido de serpiente y tacones dorados",
+      "gal.a3": "Escaparate con conjuntos de encaje blanco, un vestido con estampado de serpiente y tacones dorados",
       "gal.a4": "Chaqueta de terciopelo oscuro con collares rojos de cuentas y un bolso con tachuelas",
-      "gal.a5": "Jersey marrón de lunares con un pañuelo de seda estampado",
+      "gal.a5": "Jersey marrón de lunares con un pañuelo de seda con estampado de cachemir",
       "gal.a6": "Chaqueta de piel suave con collares superpuestos y botines",
-      "gal.a7": "Camisa crema plisada con falda plisada oscura y estola de pelo",
-      "gal.a8": "Top crema esponjoso con minifalda de cuadros y botas rojas",
+      "gal.a7": "Camisa crema plisada con falda plisada oscura y estola de piel sintética",
+      "gal.a8": "Top crema mullido con minifalda de cuadros y botas rojas",
       "visit.eyebrow": "Encuéntranos", "visit.title": "Visita Cleo", "visit.address": "Dirección", "visit.hours": "Horario", "visit.phone": "Teléfono",
       "map.title": "Mapa con la ubicación de Cleo en Estepona",
-      "wa.default": "¡Hola Cleo! Os he encontrado en vuestra web.",
+      "wa.default": "¡Hola Cleo! Os he encontrado a través de vuestra web.",
       "foot.tag": "Boutique de moda en Estepona, Málaga.",
       "ph.addr": "[AÑADIR DIRECCIÓN]", "ph.hours": "[AÑADIR HORARIO]",
-      "lang.btn": "EN", "lb.close": "Cerrar", "lb.prev": "Anterior", "lb.next": "Siguiente"
+      "meta.title": "Cleo Estepona | Boutique de moda en Estepona", "meta.desc": "Cleo es una boutique de moda femenina en Estepona. Vestidos, encaje, punto, joyas y bolsos.", "lb.close": "Cerrar", "lb.prev": "Anterior", "lb.next": "Siguiente"
     }
   };
 
@@ -163,18 +163,21 @@
     doc.querySelectorAll("[data-i18n]").forEach(function (el) { el.textContent = t(el.getAttribute("data-i18n")); });
     doc.querySelectorAll("[data-i18n-html]").forEach(function (el) { el.innerHTML = t(el.getAttribute("data-i18n-html")); });
     doc.querySelectorAll("img[data-alt]").forEach(function (im) { im.alt = t(im.getAttribute("data-alt")); });
-    var lb = doc.getElementById("lang");
-    lb.textContent = t("lang.btn");
+    doc.title = t("meta.title");
+    doc.querySelector('meta[name="description"]').setAttribute("content", t("meta.desc"));
+    doc.querySelectorAll("#lang [data-l]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-l") === lang ? "true" : "false"); });
     doc.getElementById("map").title = t("map.title");
     doc.getElementById("lbX").setAttribute("aria-label", t("lb.close"));
     doc.getElementById("lbP").setAttribute("aria-label", t("lb.prev"));
     doc.getElementById("lbN").setAttribute("aria-label", t("lb.next"));
     applyLinks(); applyContact();
   }
-  doc.getElementById("lang").addEventListener("click", function () {
-    lang = lang === "en" ? "es" : "en";
-    try { localStorage.setItem("cleo-lang", lang); } catch (e) {}
-    applyLang();
+  doc.querySelectorAll("#lang [data-l]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      lang = b.getAttribute("data-l");
+      try { localStorage.setItem("cleo-lang", lang); } catch (e) {}
+      applyLang();
+    });
   });
 
   /* ---------- Header on scroll ---------- */

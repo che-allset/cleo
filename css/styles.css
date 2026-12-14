@@ -80,9 +80,14 @@ section[id]{scroll-margin-top:72px}
 .nav a::after{content:"";position:absolute;left:4px;right:4px;bottom:4px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
 .nav a:hover::after{transform:scaleX(1)}
 .header__actions{display:flex;align-items:center;gap:10px}
-.lang{min-width:44px;min-height:44px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:inherit;font:500 .8rem/1 var(--body);letter-spacing:.1em;cursor:pointer;transition:background .25s,color .25s}
-.lang:hover{background:var(--ivory);color:var(--espresso)}
-.header.is-scrolled .lang:hover{background:var(--espresso);color:var(--ivory)}
+.lang{display:flex;align-items:center;gap:2px;font:500 .82rem/1 var(--body);letter-spacing:.14em}
+.lang span{opacity:.5}
+.lang button{min-width:44px;min-height:44px;padding:0;border:0;background:transparent;color:inherit;font:inherit;letter-spacing:inherit;cursor:pointer;opacity:.6;position:relative;transition:opacity .25s}
+.lang button::after{content:"";position:absolute;left:50%;bottom:9px;width:0;height:1.5px;background:var(--gold-light);transform:translateX(-50%);transition:width .3s var(--ease)}
+.header.is-scrolled .lang button::after{background:var(--gold-deep)}
+.lang button:hover{opacity:1}
+.lang button[aria-pressed="true"]{opacity:1}
+.lang button[aria-pressed="true"]::after{width:18px}
 
 /* ---------- Hero ---------- */
 .hero{position:relative;min-height:100vh;min-height:100svh;display:grid;background:var(--espresso-deep);color:var(--ivory);overflow:hidden;isolation:isolate}

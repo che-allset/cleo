@@ -47,7 +47,11 @@
       <a href="#visit" data-i18n="nav.visit">Visit</a>
     </nav>
     <div class="header__actions">
-      <button class="lang" id="lang" type="button" aria-label="Cambiar idioma / Change language">ES</button>
+      <div class="lang" id="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-l="en" aria-pressed="true">EN</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-l="es" aria-pressed="false">ES</button>
+      </div>
     </div>
   </div>
 </header>

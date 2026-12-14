@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.2 (2026-12-14)
+- Language switch is now a visible EN / ES toggle; page title and description follow the language.
+- Spanish copy proofread and corrected (naturalness, agreement, image descriptions).
+- Cache headers relaxed: CSS/JS always revalidate, assets cache for 1 day, so updates show up quickly.
+
 ## 0.3.1 (2026-12-14)
 - New hero headline: "Style, sun-kissed." (ES: "Estilo, bañado de sol."); share image updated.
 
