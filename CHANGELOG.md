@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.1 (2026-12-14)
+- New hero headline: "Style, sun-kissed." (ES: "Estilo, bañado de sol."); share image updated.
+
 ## 0.3.0 (2026-12-14)
 - WhatsApp logo moved to the bottom-right corner of the footer.
 - Address, phone and Instagram added from public listings (Calle Terraza 59, 29680 Estepona; +34 951 974 509; @cleocolecciones). Single directory source, owner must confirm. The phone is a landline, so confirm it is on WhatsApp.
