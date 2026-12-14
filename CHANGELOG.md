@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.6 (2026-12-15)
+- Link preview fixed: canonical and Open Graph image now point at the live domain (cleo-che-4bb4.vercel.app); added og:url, image size and Twitter image tags. If a custom domain is added, update these in `index.html`.
+
 ## 0.3.5 (2026-12-15)
 - Tighter, even spacing between sections (page about 14% shorter on desktop); fixed the About photo rendering too tall; smaller map on desktop.
 
