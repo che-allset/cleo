@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.5 (2026-12-15)
+- Tighter, even spacing between sections (page about 14% shorter on desktop); fixed the About photo rendering too tall; smaller map on desktop.
+
 ## 0.3.3 (2026-12-14)
 - CSS/JS links carry a version (`?v=`) so browsers that cached the old files load the new ones. Bump the number on each release.
 
