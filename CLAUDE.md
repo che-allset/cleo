@@ -6,17 +6,17 @@ Static marketing site for Cleo, a women's fashion boutique in Estepona. Plain HT
 `python3 -m http.server 8080` in the project root, then open http://localhost:8080 (paths are root-absolute, so use a server, not file://).
 
 ## Structure
-- `index.html`: all sections (hero, about, collection, band, gallery, visit, chat, footer), mobile bar, lightbox
+- `index.html`: all sections (hero, about, collection, band, gallery, visit, footer), lightbox
 - `css/styles.css`: design tokens in `:root`, mobile first, breakpoints 640 / 900
 - `js/config.js`: the ONLY place for business details (WhatsApp, phone, address, hours, Instagram)
 - `js/main.js`: EN/ES copy, WhatsApp/maps links, JSON-LD, reveal, parallax, lightbox, hero video
-- `assets/`: logo SVGs, fonts (self-hosted woff2), `img/` (WebP), `video/hero.mp4` + `hero.webm`
+- `assets/`: logo SVGs, fonts (self-hosted woff2), `img/` (WebP), `video/hero.mp4` (mobile), `hero-hd.mp4` (desktop), `hero.webm` (fallback)
 - `vercel.json`: clean URLs and cache headers
 
 ## Design rules
-- Palette: ivory `#F7F1E8`, espresso `#2B1E18`, antique gold `#B8893B` (+ `--gold-light` on dark, `--gold-deep` for text on light). WhatsApp green only on WhatsApp actions.
+- Palette: ivory `#F7F1E8`, espresso `#2B1E18`, antique gold `#B8893B` (+ `--gold-light` on dark, `--gold-deep` for text on light). WhatsApp appears ONLY as the logo button at the bottom of the footer (owner's request). Do not add WhatsApp buttons elsewhere.
 - Fonts: Cormorant Garamond (display), Jost (body).
-- Signature shape: the shop's arched doorway (hero video frame, gallery tiles, section edges).
+- Signature shape: the shop's arched doorway (gallery tiles, section edges). The hero video is full-bleed on all screen sizes.
 - Respect `prefers-reduced-motion` (video paused, no reveal animation).
 
 ## Content rules

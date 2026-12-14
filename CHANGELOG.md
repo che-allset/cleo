@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0 (2026-12-14)
+- Hero video is now full-bleed on desktop too (was an arch frame at the side); sharper 1080 px file for large screens, poster upgraded.
+- WhatsApp now appears only as the logo button at the bottom of the footer. Removed the header button, hero button, collection links, chat section, visit-page button, floating button and mobile bottom bar. Copy that mentioned WhatsApp was reworded.
+- Footer gets the same arched top edge as the sections.
+
 ## 0.1.0 (2026-12-14)
 - First full build from the approved plan (PLAN.md).
 - Hero: cropped and compressed portrait video (MP4 1.6 MB, WebM 3.0 MB) in an arch frame on desktop, full-bleed on mobile, arch-opening reveal, poster fallback for reduced motion and save-data.
