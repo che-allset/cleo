@@ -82,12 +82,17 @@
 
   <!-- ABOUT -->
   <section class="sec sec--ivory sec--dome" id="about">
-    <div class="wrap wrap--narrow">
+    <div class="wrap about">
+      <div class="about__text">
       <p class="eyebrow reveal" data-i18n="about.eyebrow">About Cleo</p>
       <h2 class="h2 reveal" data-i18n-html="about.title">Fashion with a little <em>sunshine</em> in it.</h2>
       <p class="lead reveal" data-i18n="about.p1">Cleo is a women's fashion boutique in Estepona. Flowing dresses, delicate lace, soft knits, bold jewellery and bags, styled in the window and ready to try on.</p>
       <p class="reveal muted" data-i18n="about.p2">Not sure what suits you? Come by and we'll help you choose.</p>
       <!-- [ADD STORY: who started Cleo, when, and what the shop is known for. Add only facts the owner confirms.] -->
+      </div>
+      <figure class="about__img reveal">
+        <img src="/assets/img/window-mirror.webp" width="856" height="1141" loading="lazy" decoding="async" data-alt="gal.a2" alt="A striped wrap dress in front of a gold sunburst mirror">
+      </figure>
     </div>
   </section>
 
@@ -140,12 +145,12 @@
       </header>
       <div class="gal">
         <button class="gal__item reveal" type="button" data-full="/assets/img/storefront.webp"><img src="/assets/img/storefront.webp" width="856" height="642" loading="lazy" decoding="async" data-alt="gal.a1" alt="The Cleo shop front in Estepona with its arched window and wooden sign"></button>
-        <button class="gal__item gal__item--arch reveal" type="button" data-full="/assets/img/window-mirror.webp"><img src="/assets/img/window-mirror.webp" width="856" height="1141" loading="lazy" decoding="async" data-alt="gal.a2" alt="A striped wrap dress in front of a gold sunburst mirror"></button>
         <button class="gal__item reveal" type="button" data-full="/assets/img/look-knit.webp"><img src="/assets/img/look-knit.webp" width="900" height="1808" loading="lazy" decoding="async" data-alt="gal.a5" alt="Brown polka dot knit with a paisley silk scarf"></button>
         <button class="gal__item gal__item--arch reveal" type="button" data-full="/assets/img/look-velvet.webp"><img src="/assets/img/look-velvet.webp" width="900" height="1808" loading="lazy" decoding="async" data-alt="gal.a4" alt="Dark velvet jacket styled with red beaded necklaces and a studded bag"></button>
         <button class="gal__item reveal" type="button" data-full="/assets/img/window-lace.webp"><img src="/assets/img/window-lace.webp" width="856" height="823" loading="lazy" decoding="async" data-alt="gal.a3" alt="Window display with white lace outfits, a snakeprint dress and gold heels"></button>
-        <button class="gal__item reveal" type="button" data-full="/assets/img/look-leather.webp"><img src="/assets/img/look-leather.webp" width="900" height="1808" loading="lazy" decoding="async" data-alt="gal.a6" alt="Soft leather jacket with layered necklaces and ankle boots"></button>
-        <button class="gal__item gal__item--arch reveal" type="button" data-full="/assets/img/look-fringe.webp"><img src="/assets/img/look-fringe.webp" width="900" height="1808" loading="lazy" decoding="async" data-alt="gal.a8" alt="Fluffy cream top with a checked mini skirt and red boots"></button>
+        <button class="gal__item gal__item--arch reveal" type="button" data-full="/assets/img/look-leather.webp"><img src="/assets/img/look-leather.webp" width="900" height="1808" loading="lazy" decoding="async" data-alt="gal.a6" alt="Soft leather jacket with layered necklaces and ankle boots"></button>
+        <button class="gal__item reveal" type="button" data-full="/assets/img/look-fringe.webp"><img src="/assets/img/look-fringe.webp" width="900" height="1808" loading="lazy" decoding="async" data-alt="gal.a8" alt="Fluffy cream top with a checked mini skirt and red boots"></button>
+        <button class="gal__item gal__item--arch reveal" type="button" data-full="/assets/img/look-shirt.webp"><img src="/assets/img/look-shirt.webp" width="900" height="1808" loading="lazy" decoding="async" data-alt="gal.a7" alt="Cream pleated shirt with a dark pleated skirt and faux fur stole"></button>
       </div>
     </div>
   </section>
@@ -161,7 +166,11 @@
             <dt data-i18n="visit.address">Address</dt>
             <dd id="addr">[ADD ADDRESS]</dd>
           </div>
-          <div>
+          <div id="phoneRow" hidden>
+            <dt data-i18n="visit.phone">Phone</dt>
+            <dd><a id="visitTel" href="#"></a></dd>
+          </div>
+          <div id="hoursRow" hidden>
             <dt data-i18n="visit.hours">Opening hours</dt>
             <dd id="hours">[ADD OPENING HOURS]</dd>
           </div>
@@ -199,10 +208,10 @@
     </div>
   </div>
   <div class="wrap footer__bottom">
+    <p class="legal">© 2026 Cleo Estepona</p>
     <a class="wa-circle" data-wa href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
       <svg aria-hidden="true"><use href="#i-wa"/></svg>
     </a>
-    <p class="legal">© 2026 Cleo Estepona</p>
   </div>
 </footer>
 

@@ -33,7 +33,7 @@
       "gal.a6": "Soft leather jacket with layered necklaces and ankle boots",
       "gal.a7": "Cream pleated shirt with a dark pleated skirt and faux fur stole",
       "gal.a8": "Fluffy cream top with a checked mini skirt and red boots",
-      "visit.eyebrow": "Find us", "visit.title": "Visit Cleo", "visit.address": "Address", "visit.hours": "Opening hours",
+      "visit.eyebrow": "Find us", "visit.title": "Visit Cleo", "visit.address": "Address", "visit.hours": "Opening hours", "visit.phone": "Phone",
       "map.title": "Map showing Cleo in Estepona",
       "wa.default": "Hello Cleo! I found you on your website.",
       "foot.tag": "Fashion boutique in Estepona, Málaga.",
@@ -67,7 +67,7 @@
       "gal.a6": "Chaqueta de piel suave con collares superpuestos y botines",
       "gal.a7": "Camisa crema plisada con falda plisada oscura y estola de pelo",
       "gal.a8": "Top crema esponjoso con minifalda de cuadros y botas rojas",
-      "visit.eyebrow": "Encuéntranos", "visit.title": "Visita Cleo", "visit.address": "Dirección", "visit.hours": "Horario",
+      "visit.eyebrow": "Encuéntranos", "visit.title": "Visita Cleo", "visit.address": "Dirección", "visit.hours": "Horario", "visit.phone": "Teléfono",
       "map.title": "Mapa con la ubicación de Cleo en Estepona",
       "wa.default": "¡Hola Cleo! Os he encontrado en vuestra web.",
       "foot.tag": "Boutique de moda en Estepona, Málaga.",
@@ -86,6 +86,10 @@
   }
 
   function t(k) { return (T[lang] && T[lang][k]) || T.en[k] || ""; }
+  function pretty(n) {
+    n = digits(n);
+    return n.length === 11 && n.indexOf("34") === 0 ? "+34 " + n.slice(2, 5) + " " + n.slice(5, 8) + " " + n.slice(8) : "+" + n;
+  }
   function digits(s) { return String(s || "").replace(/\D/g, ""); }
 
   /* ---------- Links built from config ---------- */
@@ -94,7 +98,7 @@
     var text = encodeURIComponent(msg || t("wa.default"));
     return "https://wa.me/" + (n ? n + "?text=" : "?text=") + text;
   }
-  function mapsQuery() { return C.address ? C.address + ", Estepona" : "Estepona, Málaga, Spain"; }
+  function mapsQuery() { return C.address ? (/estepona/i.test(C.address) ? C.address : C.address + ", Estepona") : "Estepona, Málaga, Spain"; }
 
   function applyLinks() {
     doc.querySelectorAll("[data-wa]").forEach(function (a) {
@@ -114,7 +118,10 @@
     var ph = digits(C.phone);
     var tel = doc.getElementById("footTel");
     if (ph) {
-      tel.href = "tel:+" + ph; tel.textContent = "+" + ph; tel.hidden = false;
+      tel.href = "tel:+" + ph; tel.textContent = pretty(ph); tel.hidden = false;
+      var vt = doc.getElementById("visitTel");
+      vt.href = "tel:+" + ph; vt.textContent = pretty(ph);
+      doc.getElementById("phoneRow").hidden = false;
     }
     var ig = doc.getElementById("ig");
     if (C.instagram) { ig.href = C.instagram; ig.hidden = false; }
@@ -125,6 +132,7 @@
     addr.textContent = a; fAddr.textContent = a;
     addr.classList.toggle("is-ph", !C.address); fAddr.classList.toggle("is-ph", !C.address);
     if (C.hours && C.hours.length) {
+      doc.getElementById("hoursRow").hidden = false;
       hours.innerHTML = "";
       C.hours.forEach(function (h) {
         var d = doc.createElement("span");
@@ -132,7 +140,7 @@
         hours.appendChild(d);
       });
       hours.classList.remove("is-ph");
-    } else { hours.textContent = t("ph.hours"); hours.classList.add("is-ph"); }
+    } else { doc.getElementById("hoursRow").hidden = true; }
   }
 
   function applyJsonLd() {

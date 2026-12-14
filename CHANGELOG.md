@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 (2026-12-14)
+- WhatsApp logo moved to the bottom-right corner of the footer.
+- Address, phone and Instagram added from public listings (Calle Terraza 59, 29680 Estepona; +34 951 974 509; @cleocolecciones). Single directory source, owner must confirm. The phone is a landline, so confirm it is on WhatsApp.
+- Opening hours row stays hidden until real hours are added in `js/config.js`.
+- Polish: About section with arched photo, hero text entrance animation, softer band mark, map query fix, gallery reordered.
+
 ## 0.2.0 (2026-12-14)
 - Hero video is now full-bleed on desktop too (was an arch frame at the side); sharper 1080 px file for large screens, poster upgraded.
 - WhatsApp now appears only as the logo button at the bottom of the footer. Removed the header button, hero button, collection links, chat section, visit-page button, floating button and mobile bottom bar. Copy that mentioned WhatsApp was reworded.
