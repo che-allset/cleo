@@ -25,7 +25,7 @@ Static marketing site for Cleo, a women's fashion boutique in Estepona. Plain HT
 - Only photos confirmed as Cleo go in the gallery. Originals are kept outside the repo.
 
 ## Open items (see CHANGELOG)
-confirm address/phone/Instagram (single public listing) and that the phone is on WhatsApp, opening hours, reviews, photo confirmations/rights, canonical domain (currently `cleo-che-4bb4.vercel.app` in `index.html` meta tags).
+confirm address/phone/Instagram (single public listing) and that the phone is on WhatsApp, opening hours, reviews, photo confirmations/rights, canonical domain (currently `cleo-gamma-ochre.vercel.app` in `index.html` meta tags).
 
 ## Releasing
 Bump the `?v=` number on the CSS/JS links in `index.html` with every change to those files, so visitors never see stale copies.

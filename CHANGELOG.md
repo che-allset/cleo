@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.7 (2026-12-15)
+- Share-preview tags now use the real live domain (cleo-gamma-ochre.vercel.app).
+
 ## 0.3.6 (2026-12-15)
 - Link preview fixed: canonical and Open Graph image now point at the live domain (cleo-che-4bb4.vercel.app); added og:url, image size and Twitter image tags. If a custom domain is added, update these in `index.html`.
 
